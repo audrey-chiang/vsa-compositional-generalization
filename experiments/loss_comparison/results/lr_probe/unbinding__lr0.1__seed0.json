@@ -1,0 +1,203 @@
+{
+ "config": {
+  "loss": "unbinding",
+  "split": "position-type",
+  "seed": 0,
+  "n": 512,
+  "s_init": 6.0,
+  "lr": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "batch_size": 16,
+  "clip": 10.0,
+  "epochs": 10,
+  "val_fraction": 0.15
+ },
+ "device": "mps",
+ "seconds": 381.7086899280548,
+ "sizes": {
+  "train": 5712,
+  "val": 1008,
+  "test": 2880
+ },
+ "best_epoch": 2,
+ "best": {
+  "train": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "val": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "test": {
+   "pair_acc": 0.12222222222222222,
+   "type_acc": 0.12222222222222222,
+   "pos_acc": 1.0
+  }
+ },
+ "final": {
+  "train": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "val": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "test": {
+   "pair_acc": 0.013888888888888888,
+   "type_acc": 0.013888888888888888,
+   "pos_acc": 1.0
+  }
+ },
+ "test_pair_last5": 0.06999999999999999,
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 1.2896352909526236,
+   "s": 6.0,
+   "train_pair_acc": 0.912,
+   "train_type_acc": 0.912,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 0.9176587301587301,
+   "val_type_acc": 0.9176587301587301,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.020833333333333332,
+   "test_type_acc": 0.020833333333333332,
+   "test_pos_acc": 1.0,
+   "best": true
+  },
+  {
+   "epoch": 2,
+   "loss": 1.076750973693463,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.12222222222222222,
+   "test_type_acc": 0.12222222222222222,
+   "test_pos_acc": 1.0,
+   "best": true
+  },
+  {
+   "epoch": 3,
+   "loss": 1.031127951058353,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.09722222222222222,
+   "test_type_acc": 0.09722222222222222,
+   "test_pos_acc": 1.0
+  },
+  {
+   "epoch": 4,
+   "loss": 1.0203696769826553,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.10416666666666667,
+   "test_type_acc": 0.10416666666666667,
+   "test_pos_acc": 1.0
+  },
+  {
+   "epoch": 5,
+   "loss": 1.0129377918750966,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.009722222222222222,
+   "test_type_acc": 0.009722222222222222,
+   "test_pos_acc": 1.0
+  },
+  {
+   "epoch": 6,
+   "loss": 1.0091279351076825,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.08472222222222223,
+   "test_type_acc": 0.08472222222222223,
+   "test_pos_acc": 1.0
+  },
+  {
+   "epoch": 7,
+   "loss": 1.0067489380929984,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.08888888888888889,
+   "test_type_acc": 0.08888888888888889,
+   "test_pos_acc": 1.0
+  },
+  {
+   "epoch": 8,
+   "loss": 1.0055914182288974,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.09861111111111111,
+   "test_type_acc": 0.09861111111111111,
+   "test_pos_acc": 1.0
+  },
+  {
+   "epoch": 9,
+   "loss": 1.0048992052799512,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.06388888888888888,
+   "test_type_acc": 0.06388888888888888,
+   "test_pos_acc": 1.0
+  },
+  {
+   "epoch": 10,
+   "loss": 1.0039353066799688,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.013888888888888888,
+   "test_type_acc": 0.013888888888888888,
+   "test_pos_acc": 1.0
+  }
+ ]
+}

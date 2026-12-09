@@ -1,0 +1,136 @@
+{
+ "config": {
+  "loss": "unbinding",
+  "split": "position-type",
+  "seed": 0,
+  "n": 512,
+  "s_init": 6.0,
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "batch_size": 16,
+  "clip": 10.0,
+  "epochs": 5,
+  "val_fraction": 0.15,
+  "pretrained": false,
+  "angles": "zero",
+  "type_weight": 4.0
+ },
+ "device": "mps",
+ "seconds": 199.10280585289001,
+ "sizes": {
+  "train": 5712,
+  "val": 1008,
+  "test": 2880
+ },
+ "best_epoch": 2,
+ "best": {
+  "train": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "val": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "test": {
+   "pair_acc": 0.0,
+   "type_acc": 0.7194444444444444,
+   "pos_acc": 0.075
+  }
+ },
+ "final": {
+  "train": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "val": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "test": {
+   "pair_acc": 0.3333333333333333,
+   "type_acc": 0.7305555555555555,
+   "pos_acc": 0.6027777777777777
+  }
+ },
+ "test_pair_last5": 0.14055555555555554,
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 1.089293820183484,
+   "s": 6.0,
+   "train_pair_acc": 0.812,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 0.812,
+   "val_pair_acc": 0.8055555555555556,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 0.8055555555555556,
+   "test_pair_acc": 0.0,
+   "test_type_acc": 0.6027777777777777,
+   "test_pos_acc": 0.0,
+   "best": true
+  },
+  {
+   "epoch": 2,
+   "loss": 0.6927318770010599,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.0,
+   "test_type_acc": 0.7194444444444444,
+   "test_pos_acc": 0.075,
+   "best": true
+  },
+  {
+   "epoch": 3,
+   "loss": 0.6831394300407388,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.14722222222222223,
+   "test_type_acc": 0.7333333333333333,
+   "test_pos_acc": 0.40555555555555556
+  },
+  {
+   "epoch": 4,
+   "loss": 0.6769716938336691,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.2222222222222222,
+   "test_type_acc": 0.6861111111111111,
+   "test_pos_acc": 0.5361111111111111
+  },
+  {
+   "epoch": 5,
+   "loss": 0.671141623281965,
+   "s": 6.0,
+   "train_pair_acc": 1.0,
+   "train_type_acc": 1.0,
+   "train_pos_acc": 1.0,
+   "val_pair_acc": 1.0,
+   "val_type_acc": 1.0,
+   "val_pos_acc": 1.0,
+   "test_pair_acc": 0.3333333333333333,
+   "test_type_acc": 0.7305555555555555,
+   "test_pos_acc": 0.6027777777777777
+  }
+ ]
+}

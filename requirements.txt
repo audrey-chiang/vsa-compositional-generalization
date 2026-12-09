@@ -1,0 +1,5 @@
+# Tested with Python 3.14.7, torch 2.14.0, numpy 2.5.3, opencv-python-headless 5.0.0.93.
+# Hersche et al.'s nvsa package is also needed; it is not on PyPI (see README.md, Setup).
+torch
+numpy
+opencv-python-headless

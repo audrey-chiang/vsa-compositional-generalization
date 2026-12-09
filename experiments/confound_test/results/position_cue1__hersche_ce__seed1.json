@@ -1,0 +1,91 @@
+{
+ "config": {
+  "loss": "hersche_ce",
+  "split": "position_cue1",
+  "seed": 1,
+  "n": 512,
+  "s_init": 6.0,
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "batch_size": 16,
+  "clip": 10.0,
+  "epochs": 5,
+  "val_fraction": 0.15,
+  "pretrained": false,
+  "angles": "zero",
+  "type_weight": 4.0,
+  "code": "hadamard"
+ },
+ "seconds": 214.60139894485474,
+ "sizes": {
+  "train": 5712,
+  "val": 1008,
+  "test": 2880
+ },
+ "final": {
+  "train": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "val": {
+   "pair_acc": 1.0,
+   "type_acc": 1.0,
+   "pos_acc": 1.0
+  },
+  "test": {
+   "pair_acc": 0.25277777777777777,
+   "type_acc": 0.25277777777777777,
+   "pos_acc": 1.0
+  }
+ },
+ "final_test_per_combination": {
+  "t0p3": {
+   "n": 480,
+   "pred": {
+    "t0p3": 248,
+    "t4p3": 152,
+    "t1p3": 80
+   },
+   "pair_acc": 0.5166666666666667
+  },
+  "t1p2": {
+   "n": 480,
+   "pred": {
+    "t1p2": 480
+   },
+   "pair_acc": 1.0
+  },
+  "t2p0": {
+   "n": 480,
+   "pred": {
+    "t4p0": 400,
+    "t3p0": 80
+   },
+   "pair_acc": 0.0
+  },
+  "t2p1": {
+   "n": 480,
+   "pred": {
+    "t4p1": 320,
+    "t3p1": 160
+   },
+   "pair_acc": 0.0
+  },
+  "t3p2": {
+   "n": 480,
+   "pred": {
+    "t2p2": 480
+   },
+   "pair_acc": 0.0
+  },
+  "t4p2": {
+   "n": 480,
+   "pred": {
+    "t2p2": 480
+   },
+   "pair_acc": 0.0
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "config": {
+  "loss": "unbinding_cos",
+  "split": "position-type",
+  "seed": 5,
+  "n": 512,
+  "s_init": 6.0,
+  "lr": 0.01,
+  "momentum": 0.9,
+  "weight_decay": 0.0001,
+  "batch_size": 16,
+  "clip": 10.0,
+  "epochs": 5,
+  "val_fraction": 0.15,
+  "pretrained": false,
+  "angles": "zero",
+  "type_weight": 4.0,
+  "code": "hadamard"
+ },
+ "seconds": 219.2996208667755,
+ "sizes": {
+  "train": 5712,
+  "val": 1008,
+  "test": 2880
+ },
+ "final": {
+  "train": {
+   "pair_acc": 0.3581932773109244,
+   "type_acc": 1.0,
+   "pos_acc": 0.3581932773109244
+  },
+  "val": {
+   "pair_acc": 0.35119047619047616,
+   "type_acc": 1.0,
+   "pos_acc": 0.35119047619047616
+  },
+  "test": {
+   "pair_acc": 0.0,
+   "type_acc": 0.7277777777777777,
+   "pos_acc": 0.0
+  }
+ },
+ "final_test_per_combination": {
+  "t1p1": {
+   "n": 480,
+   "pred": {
+    "t1p0": 480
+   },
+   "pair_acc": 0.0
+  },
+  "t1p2": {
+   "n": 480,
+   "pred": {
+    "t1p0": 480
+   },
+   "pair_acc": 0.0
+  },
+  "t3p1": {
+   "n": 480,
+   "pred": {
+    "t3p0": 480
+   },
+   "pair_acc": 0.0
+  },
+  "t3p2": {
+   "n": 480,
+   "pred": {
+    "t3p0": 480
+   },
+   "pair_acc": 0.0
+  },
+  "t4p1": {
+   "n": 480,
+   "pred": {
+    "t1p0": 312,
+    "t4p0": 112,
+    "t0p0": 32,
+    "t2p0": 24
+   },
+   "pair_acc": 0.0
+  },
+  "t4p2": {
+   "n": 480,
+   "pred": {
+    "t1p0": 216,
+    "t0p0": 200,
+    "t4p0": 64
+   },
+   "pair_acc": 0.0
+  }
+ },
+ "lam": 1.0,
+ "penalty_last_epoch": {
+  "train": {
+   "type": 0.0002063001279069596,
+   "pos": 0.0008337215027388404
+  },
+  "test": {
+   "type": 0.12241131994459364,
+   "pos": 0.003058354225423601
+  }
+ }
+}
