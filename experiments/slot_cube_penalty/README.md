@@ -27,9 +27,9 @@ type weight. The two slots are averaged with equal weight, so the penalty lies i
 
 d_a is zero exactly at the ±1 vectors in the span of the slot's fillers. For the Hadamard code these include spurious
 points: 18 legal shape points, of which 10 are ±fillers and 8 spurious, such as (−f_tri + f_sq + f_pent + f_hex)/2, and 16
-legal position points, 8 of them spurious. Spurious points exist exactly when four of a slot's fillers multiply to the
-all-ones vector (their messages are not a Sidon set; see the report's theory section). Here f_tri ⊙ f_sq ⊙ f_pent ⊙ f_hex = 1
-and the four position fillers multiply to 1. `analyze.py` reports which kind of legal point each output is nearest to.
+legal position points, 8 of them spurious. They come from product relations among the fillers:
+f_tri ⊙ f_sq ⊙ f_pent ⊙ f_hex = 1, so (−f_tri + f_sq + f_pent + f_hex)/2 is the coordinatewise majority of f_sq, f_pent and
+f_hex, and likewise the four position fillers multiply to 1. `analyze.py` reports which kind of legal point each output is nearest to.
 
 ## Commands
 
